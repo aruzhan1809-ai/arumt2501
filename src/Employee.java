@@ -1,4 +1,4 @@
-package org.example;
+
  class Employee extends Human implements Iwork, Istudy {
     private String position;
     private float salary;

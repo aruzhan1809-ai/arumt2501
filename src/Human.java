@@ -1,6 +1,3 @@
-package org.example;
-package org.example;
-
 abstract class Human {
     protected int age;
     protected String name;

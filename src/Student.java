@@ -1,4 +1,3 @@
-package org.example;
  final class Student extends Human implements Istudy {
 
     public final String university;
